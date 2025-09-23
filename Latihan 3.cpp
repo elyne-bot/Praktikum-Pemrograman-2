@@ -11,19 +11,16 @@ int main() {
     cout << "Masukkan pin: ";
     cin >> pin;
 
-    // kalau bukan ugo -> langsung keluar
-    if (username != "ugo") {
+    if (username == "ugo") {
+        if (pin >= 0 && pin <= 9999) {
+            cout << "Akses diterima" << endl;
+        } else {
+            cout << "PIN invalid" << endl;
+        }
+    } else {
         cout << "User tidak dikenali" << endl;
-        return 0;
     }
 
-    // kalau pin invalid -> langsung keluar
-    if (pin < 0 || pin > 9999) {
-        cout << "PIN invalid" << endl;
-        return 0;
-    }
-
-    // kalau sudah lolos dua syarat di atas
-    cout << "Akses diterima" << endl;
     return 0;
 }
+
