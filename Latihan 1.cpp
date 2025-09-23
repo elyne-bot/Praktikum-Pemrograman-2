@@ -8,7 +8,7 @@ int main(){
  cout<<"Bilangan positif"<<endl;}
 else if (x<0){
  cout<<"Bilangan negatif"<<endl;}
-else if (x=0){
+else if (x==0){
  cout<<"Nol"<<endl;}
 if (x !=0){
  if (x % 2 == 0 )
@@ -16,4 +16,5 @@ if (x !=0){
 else
  cout<<"ganjil"<<endl;}
  return 0;
+
 }
