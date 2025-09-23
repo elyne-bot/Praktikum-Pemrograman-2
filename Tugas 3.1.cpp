@@ -5,20 +5,19 @@ int main(){
  cout<<"Masukan sebuah bilangan bulat atau desimal:"; 
  cin>>nilai; 
  if(nilai>=80) 
-  cout<<"Nilai A"<< endl;
+  cout<<"Selamat nilaimu A"<< endl;
  else  
  if(nilai < 80 && nilai >= 60)
-  cout<<"Nilai B"<<endl;
+  cout<<"Selamat nilaimu B"<<endl;
  else
  if(nilai < 60 && nilai >= 40)
-  cout<<"Nilai C"<<endl;
+  cout<<"Selamat nilaimu C"<<endl;
  else
- if(nilai < 40 && nilai >= 20)
-  cout<<"Nilai D"<<endl;
+ if(nilai < 40 && nilai > 20)
+  cout<<"Semangat nilaimu D"<<endl;
  else 
  if(nilai < 20)
-  cout<<"Nilai E"<<endl;
-  cout<<"Selesai";
+  cout<<"Semangat nilaimu E"<<endl;
 return 0;
 }
 
