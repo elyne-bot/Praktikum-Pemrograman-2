@@ -1,7 +1,7 @@
 #include <iostream> 
 using namespace std; 
 int main(){ 
- int nilai = 0; 
+ float nilai; 
  cout<<"Masukan sebuah bilangan bulat atau desimal:"; 
  cin>>nilai; 
  if(nilai>=80) 
@@ -13,7 +13,7 @@ int main(){
  if(nilai < 60 && nilai >= 40)
   cout<<"Nilai C"<<endl;
  else
- if(nilai < 40 && nilai > 20)
+ if(nilai < 40 && nilai >= 20)
   cout<<"Nilai D"<<endl;
  else 
  if(nilai < 20)
@@ -21,5 +21,6 @@ int main(){
   cout<<"Selesai";
 return 0;
 }
+
 
 
