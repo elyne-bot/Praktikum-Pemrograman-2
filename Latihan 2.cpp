@@ -21,7 +21,7 @@ using namespace std;
     break;
     case 4:
         if (b == 0) {
-            cout << "Error" << endl;
+            cout << "pembagian dengan nol tidak diperbolehkan" << endl;
         } else {
             cout << "Hasil: " << (a / b) << endl;
         }
@@ -31,3 +31,4 @@ using namespace std;
     }
     return 0;
 }
+
